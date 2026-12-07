@@ -925,6 +925,7 @@
     .reveal-kicker { margin: 0 0 3px; color: #f1d395; font: 600 .55rem/1.35 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
     .reveal-names { margin: 0; color: #fff4de; font: 500 clamp(1.65rem, 7vw, 2.6rem)/1.05 var(--serif); }
     .reveal-family { margin: 4px 0; color: rgba(255,244,222,.92); font: 400 .59rem/1.45 var(--sans); }
+    .reveal-family.bride-family { margin-top: 7px; }
     .reveal-amp { margin: 2px 0; color: #e7c983; font: italic 500 1.25rem/1 var(--serif); }
     .reveal-copy { max-width: 450px; margin: 8px auto 5px; color: #fff5df; font: 400 .7rem/1.45 var(--serif); }
     .reveal-date { margin: 8px 0 2px; color: #f4d995; font: 500 .77rem/1.4 var(--sans); letter-spacing: .04em; }
@@ -1009,6 +1010,7 @@
       .reveal-invitation { padding-block: 8px; }
       .reveal-ganesh { width: 27px; height: 27px; margin-bottom: 2px; }
       .reveal-family { margin: 2px 0; font-size: .5rem; }
+      .reveal-family.bride-family { margin-top: 5px; }
       .reveal-amp { margin: 1px 0; font-size: 1rem; }
       .reveal-copy { margin: 4px auto 2px; font-size: .6rem; }
       .reveal-date { margin-top: 3px; }
@@ -1170,6 +1172,7 @@
     .book-page-kicker { margin: 0 0 5px; color: #8e6d3e; font: 600 .55rem/1.35 var(--sans); letter-spacing: .13em; text-transform: uppercase; }
     .book-page-names { margin: 0; color: #6e1f2f; font: 500 clamp(1.7rem, 7vw, 2.45rem)/1.05 var(--serif); }
     .book-page-family { margin: 3px 0; color: #654b4b; font: 400 .55rem/1.4 var(--sans); }
+    .book-page-family.bride-family { margin-top: 6px; }
     .book-page-amp { margin: 1px 0; color: #b38b4e; font: italic 500 1rem/1 var(--serif); }
     .book-page-copy { max-width: 290px; margin: 7px auto 4px; color: #62434a; font: 400 .67rem/1.4 var(--serif); }
     .book-page-date { margin: 5px 0 2px; color: #855d30; font: 600 .66rem/1.4 var(--sans); }
@@ -1352,6 +1355,7 @@
       .book-page-content { padding-block: 8px; }
       .book-page-ganesh { width: 26px; height: 26px; margin-bottom: 2px; }
       .book-page-family { margin-block: 2px; font-size: .47rem; }
+      .book-page-family.bride-family { margin-top: 4px; }
       .book-page-copy { margin-block: 3px; font-size: .56rem; }
       .book-page-date { margin-top: 3px; }
     }
@@ -1803,6 +1807,7 @@
       .hero h1, .hero .hero-name { font-size: clamp(2.6rem, 11vw, 3.8rem); }
       .hero .amp { margin-block: 4px; }
       .family-line { margin-top: 6px; font-size: .71rem; }
+      .family-line.bride-family { margin-top: 9px; }
       .invite-copy { margin-top: 10px; font-size: .81rem; }
       .arrow-down { width: 38px; height: 38px; margin-top: 11px; }
     }
@@ -1903,6 +1908,10 @@
     .name-letter { display: inline-block; animation: name-appear .56s cubic-bezier(.2,.8,.2,1) both; }
     .hero .amp { margin: 9px 0 7px; color: #b88d4c; font-size: clamp(2.1rem, 9vw, 3rem); }
     .family-line { max-width: 320px; margin: 11px auto 0; color: #67575c; font-size: .77rem; line-height: 1.55; }
+    .family-line.bride-family { margin-top: 15px; }
+    @media (max-height: 700px) {
+      .family-line.bride-family { margin-top: 9px; }
+    }
     .invite-copy { max-width: 300px; margin: 17px auto 0; color: #5d4a51; font-size: .91rem; line-height: 1.68; }
     .arrow-down {
       width: 44px; height: 44px; margin-top: 18px;
@@ -2583,7 +2592,7 @@
           <svg class="ganesh book-page-ganesh" viewBox="0 0 128 128" aria-hidden="true"><use href="#ganesh-mark"></use></svg>
           <p class="book-page-kicker" data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
           <h1 class="book-page-names serif" data-en="Divya" data-mr="दिव्या">Divya</h1>
-          <p class="book-page-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+          <p class="book-page-family bride-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
           <p class="book-page-amp" aria-hidden="true">&amp;</p>
           <h1 class="book-page-names serif" data-en="Akash" data-mr="आकाश">Akash</h1>
           <p class="book-page-family" data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
@@ -2802,7 +2811,7 @@
       <svg class="ganesh reveal-ganesh" viewBox="0 0 128 128"><use href="#ganesh-mark"></use></svg>
       <p class="reveal-kicker" data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
       <h1 class="reveal-names serif" data-en="Divya" data-mr="दिव्या">Divya</h1>
-      <p class="reveal-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+      <p class="reveal-family bride-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
       <p class="reveal-amp" aria-hidden="true">&amp;</p>
       <h1 class="reveal-names serif" data-en="Akash" data-mr="आकाश">Akash</h1>
       <p class="reveal-family" data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
@@ -2836,7 +2845,7 @@
       <p class="ganesh-greeting hero-greeting" data-en="Shree Ganeshaya Namah" data-mr="॥ श्री गणेशाय नमः ॥">Shree Ganeshaya Namah</p>
       <p class="eyebrow" data-reveal data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
       <h1 class="serif" data-reveal><span id="brideName">Divya</span></h1>
-      <p class="family-line" data-reveal data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+      <p class="family-line bride-family" data-reveal data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
       <span class="amp" data-reveal aria-hidden="true">&amp;</span>
       <p class="hero-name serif" data-reveal><span id="groomName">Akash</span></p>
       <p class="family-line" data-reveal data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
