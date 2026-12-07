@@ -923,9 +923,9 @@
     .intro.is-opening .reveal-invitation { animation: invitation-rise .85s cubic-bezier(.2,.75,.2,1) 4.85s both; }
     .reveal-ganesh { display: block; width: 38px; height: 38px; margin: 0 auto 6px; color: #f0d18a; filter: drop-shadow(0 0 9px rgba(244,208,130,.75)); }
     .reveal-kicker { margin: 0 0 3px; color: #f1d395; font: 600 .55rem/1.35 var(--sans); letter-spacing: .16em; text-transform: uppercase; }
-    .reveal-names { margin: 0 0 7px; color: #fff4de; font: 500 clamp(1.65rem, 7vw, 2.6rem)/1.05 var(--serif); }
-    .reveal-names span { color: #e7c983; padding: 0 .11em; }
+    .reveal-names { margin: 0; color: #fff4de; font: 500 clamp(1.65rem, 7vw, 2.6rem)/1.05 var(--serif); }
     .reveal-family { margin: 4px 0; color: rgba(255,244,222,.92); font: 400 .59rem/1.45 var(--sans); }
+    .reveal-amp { margin: 2px 0; color: #e7c983; font: italic 500 1.25rem/1 var(--serif); }
     .reveal-copy { max-width: 450px; margin: 8px auto 5px; color: #fff5df; font: 400 .7rem/1.45 var(--serif); }
     .reveal-date { margin: 8px 0 2px; color: #f4d995; font: 500 .77rem/1.4 var(--sans); letter-spacing: .04em; }
     .reveal-venue { max-width: 390px; margin: 3px auto 0; color: rgba(255,241,216,.9); font: 400 .54rem/1.4 var(--sans); }
@@ -998,6 +998,7 @@
       .reveal-invitation { width: min(90vw, 440px); padding: 12px 10px; }
       .reveal-ganesh { width: 31px; height: 31px; margin-bottom: 4px; }
       .reveal-names { margin-bottom: 4px; }
+      .reveal-amp { font-size: 1.1rem; }
       .reveal-family { font-size: .53rem; }
       .reveal-copy { margin: 5px auto 3px; font-size: .64rem; }
       .reveal-date { margin-top: 5px; font-size: .7rem; }
@@ -1008,6 +1009,7 @@
       .reveal-invitation { padding-block: 8px; }
       .reveal-ganesh { width: 27px; height: 27px; margin-bottom: 2px; }
       .reveal-family { margin: 2px 0; font-size: .5rem; }
+      .reveal-amp { margin: 1px 0; font-size: 1rem; }
       .reveal-copy { margin: 4px auto 2px; font-size: .6rem; }
       .reveal-date { margin-top: 3px; }
     }
@@ -1153,6 +1155,8 @@
     .book-page-content > :nth-child(7) { --text-delay: 2.7s; }
     .book-page-content > :nth-child(8) { --text-delay: 2.9s; }
     .book-page-content > :nth-child(9) { --text-delay: 3.1s; }
+    .book-page-content > :nth-child(10) { --text-delay: 3.3s; }
+    .book-page-content > :nth-child(11) { --text-delay: 3.5s; }
     .book-page-content::before,
     .book-page-content::after {
       content: "✦";
@@ -1164,9 +1168,9 @@
     .book-page-content::after { right: 9px; bottom: 7px; }
     .book-page-ganesh { width: 38px; height: 38px; margin-bottom: 5px; color: #a97c39; }
     .book-page-kicker { margin: 0 0 5px; color: #8e6d3e; font: 600 .55rem/1.35 var(--sans); letter-spacing: .13em; text-transform: uppercase; }
-    .book-page-names { margin: 0 0 7px; color: #6e1f2f; font: 500 clamp(1.7rem, 7vw, 2.45rem)/1.05 var(--serif); }
-    .book-page-names span { color: #b38b4e; }
+    .book-page-names { margin: 0; color: #6e1f2f; font: 500 clamp(1.7rem, 7vw, 2.45rem)/1.05 var(--serif); }
     .book-page-family { margin: 3px 0; color: #654b4b; font: 400 .55rem/1.4 var(--sans); }
+    .book-page-amp { margin: 1px 0; color: #b38b4e; font: italic 500 1rem/1 var(--serif); }
     .book-page-copy { max-width: 290px; margin: 7px auto 4px; color: #62434a; font: 400 .67rem/1.4 var(--serif); }
     .book-page-date { margin: 5px 0 2px; color: #855d30; font: 600 .66rem/1.4 var(--sans); }
     .book-page-venue { max-width: 300px; margin: 2px auto 0; color: #745f5a; font: 400 .49rem/1.35 var(--sans); }
@@ -1594,7 +1598,7 @@
     .blessing-hint { margin: -4px 0 13px; color: #947a4d; font-size: .58rem; letter-spacing: .13em; text-transform: uppercase; }
     .eyebrow { color: #947a4d; font-size: .68rem; font-weight: 600; letter-spacing: .23em; text-transform: uppercase; }
     h1, h2, h3, p { margin-top: 0; }
-    .hero h1 {
+    .hero h1, .hero .hero-name {
       margin: 8px 0 0; color: var(--wine); font: 500 clamp(2.4rem, 11vw, 4.2rem)/1.08 var(--serif);
       letter-spacing: -.035em;
     }
@@ -1766,7 +1770,7 @@
     @media (max-height: 700px) {
       .hero { min-height: 100svh; padding-block: 66px 45px; }
       .hero-medallion { width: 58px; height: 58px; margin-bottom: 9px; }
-      .hero h1 { font-size: clamp(2.1rem, 9vw, 3.2rem); }
+      .hero h1, .hero .hero-name { font-size: clamp(2.1rem, 9vw, 3.2rem); }
       .family-line { margin-top: 5px; }
       .invite-copy { margin-top: 12px; }
       .arrow-down { margin-top: 12px; }
@@ -1780,7 +1784,7 @@
       .hero::after { top: 27%; width: 88vw; }
       .blessing-trigger { width: 70px; height: 70px; }
       .blessing-trigger .ganesh { width: 58px; height: 58px; }
-      .hero h1 { font-size: clamp(2.2rem, 11vw, 3.2rem); }
+      .hero h1, .hero .hero-name { font-size: clamp(2.2rem, 11vw, 3.2rem); }
       .family-line { max-width: 300px; font-size: .76rem; }
       .invite-copy { max-width: 290px; margin-top: 15px; font-size: .85rem; }
       .event-track { gap: 9px; }
@@ -1796,7 +1800,7 @@
       .blessing-trigger { width: 64px; height: 64px; }
       .blessing-trigger .ganesh { width: 54px; height: 54px; }
       .blessing-hint { margin-bottom: 5px; }
-      .hero h1 { font-size: clamp(2.6rem, 11vw, 3.8rem); }
+      .hero h1, .hero .hero-name { font-size: clamp(2.6rem, 11vw, 3.8rem); }
       .hero .amp { margin-block: 4px; }
       .family-line { margin-top: 6px; font-size: .71rem; }
       .invite-copy { margin-top: 10px; font-size: .81rem; }
@@ -1887,7 +1891,7 @@
       font-size: .62rem;
       letter-spacing: .2em;
     }
-    .hero h1 {
+    .hero h1, .hero .hero-name {
       margin: 5px 0 0;
       color: #5e2437;
       font-size: clamp(3.1rem, 15vw, 5.3rem);
@@ -2479,7 +2483,7 @@
       .top-controls { right: 9px; gap: 5px; }
       .pill-button { min-height: 42px; padding-inline: 10px; font-size: .64rem; }
       .hero { padding-inline: 18px; }
-      .hero h1 { font-size: clamp(2.85rem, 14vw, 4rem); }
+      .hero h1, .hero .hero-name { font-size: clamp(2.85rem, 14vw, 4rem); }
       .family-line { max-width: 295px; font-size: .72rem; }
       .invite-copy { max-width: 270px; font-size: .84rem; }
       .section-heading { font-size: clamp(2.35rem, 10vw, 3.2rem); }
@@ -2578,8 +2582,10 @@
         <div class="book-page-content" id="bookInvitation">
           <svg class="ganesh book-page-ganesh" viewBox="0 0 128 128" aria-hidden="true"><use href="#ganesh-mark"></use></svg>
           <p class="book-page-kicker" data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
-          <h1 class="book-page-names serif"><span data-en="Divya" data-mr="दिव्या">Divya</span> <span>&amp;</span> <span data-en="Akash" data-mr="आकाश">Akash</span></h1>
+          <h1 class="book-page-names serif" data-en="Divya" data-mr="दिव्या">Divya</h1>
           <p class="book-page-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+          <p class="book-page-amp" aria-hidden="true">&amp;</p>
+          <h1 class="book-page-names serif" data-en="Akash" data-mr="आकाश">Akash</h1>
           <p class="book-page-family" data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
           <p class="book-page-copy" data-en="With joy in our hearts, we invite you to join us as we begin our forever." data-mr="आमच्या नव्या प्रवासाच्या शुभारंभाला आपण उपस्थित राहावे, ही प्रेमपूर्वक विनंती.">With joy in our hearts, we invite you to join us as we begin our forever.</p>
           <p class="book-page-date" data-en="Sunday, 27 December 2026 · Pheras at 1:05 PM · Mangalashtika at 2:40 PM" data-mr="रविवार, २७ डिसेंबर २०२६ · फेरे दुपारी १:०५ वाजता · मंगलाष्टक दुपारी २:४० वाजता">Sunday, 27 December 2026 · Pheras at 1:05 PM · Mangalashtika at 2:40 PM</p>
@@ -2795,8 +2801,10 @@
     <div class="reveal-invitation" aria-hidden="true">
       <svg class="ganesh reveal-ganesh" viewBox="0 0 128 128"><use href="#ganesh-mark"></use></svg>
       <p class="reveal-kicker" data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
-      <h1 class="reveal-names serif"><span data-en="Divya" data-mr="दिव्या">Divya</span> <span>&amp;</span> <span data-en="Akash" data-mr="आकाश">Akash</span></h1>
+      <h1 class="reveal-names serif" data-en="Divya" data-mr="दिव्या">Divya</h1>
       <p class="reveal-family" data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+      <p class="reveal-amp" aria-hidden="true">&amp;</p>
+      <h1 class="reveal-names serif" data-en="Akash" data-mr="आकाश">Akash</h1>
       <p class="reveal-family" data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
       <p class="reveal-copy" data-en="With joy in our hearts, we invite you to join us as we begin our forever." data-mr="आमच्या नव्या प्रवासाच्या शुभारंभाला आपण उपस्थित राहावे, ही प्रेमपूर्वक विनंती.">With joy in our hearts, we invite you to join us as we begin our forever.</p>
       <p class="reveal-date" data-en="Sunday, 27 December 2026 · 27/12/2026 · Pheras at 1:05 PM · Mangalashtika at 2:40 PM" data-mr="रविवार, २७ डिसेंबर २०२६ · २७/१२/२०२६ · फेरे दुपारी १:०५ वाजता · मंगलाष्टक दुपारी २:४० वाजता">Sunday, 27 December 2026 · 27/12/2026 · Pheras at 1:05 PM · Mangalashtika at 2:40 PM</p>
@@ -2827,8 +2835,10 @@
       <p class="blessing-hint" data-en="Tap for a shower of blessings" data-mr="आशीर्वादांचा वर्षाव पाहण्यासाठी स्पर्श करा">Tap for a shower of blessings</p>
       <p class="ganesh-greeting hero-greeting" data-en="Shree Ganeshaya Namah" data-mr="॥ श्री गणेशाय नमः ॥">Shree Ganeshaya Namah</p>
       <p class="eyebrow" data-reveal data-en="Together with their families" data-mr="आपल्या कुटुंबियांसह">Together with their families</p>
-      <h1 class="serif" data-reveal><span id="brideName">Divya</span><span class="amp">&amp;</span><span id="groomName">Akash</span></h1>
+      <h1 class="serif" data-reveal><span id="brideName">Divya</span></h1>
       <p class="family-line" data-reveal data-en="Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat" data-mr="राजेंद्र बजरंग भगवत आणि स्वाती भगवत यांची कन्या">Daughter of Rajendra Bajrang Bhagwat &amp; Swati Bhagwat</p>
+      <span class="amp" data-reveal aria-hidden="true">&amp;</span>
+      <p class="hero-name serif" data-reveal><span id="groomName">Akash</span></p>
       <p class="family-line" data-reveal data-en="Son of Avinash Madhukar Mirgane &amp; Asha Mirgane" data-mr="अविनाश मधुकर मिरगणे आणि आशा मिरगणे यांचे सुपुत्र">Son of Avinash Madhukar Mirgane &amp; Asha Mirgane</p>
       <p class="invite-copy" data-reveal data-en="With joy in our hearts, we invite you to join us as we begin our forever." data-mr="आमच्या नव्या प्रवासाच्या शुभारंभाला आपण उपस्थित राहावे, ही प्रेमपूर्वक विनंती.">With joy in our hearts, we invite you to join us as we begin our forever.</p>
       <a class="arrow-down" id="arrowDown" href="#save-date" aria-label="Scroll to save the date">↓</a>
