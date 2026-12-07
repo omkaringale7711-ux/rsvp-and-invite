@@ -1683,8 +1683,6 @@
     .event-icon { align-self: flex-start; margin-bottom: auto; padding: 9px; border: 1px solid rgba(255,239,201,.54); border-radius: 50%; background: rgba(70,31,38,.22); font-size: 1.28rem; animation: float 2.6s ease-in-out infinite; }
     .event-title { margin: 0 0 7px; font: 500 1.72rem/1.12 var(--serif); }
     .event-meta { margin: 0 0 6px; color: rgba(255,255,255,.92); font-size: .78rem; line-height: 1.48; }
-    .dress-row { display: flex; align-items: center; gap: 8px; margin-top: 11px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.27); font-size: .72rem; color: rgba(255,255,255,.95); }
-    .swatch { width: 13px; height: 13px; flex: 0 0 13px; border-radius: 50%; border: 1px solid rgba(255,255,255,.7); background: var(--swatch); }
     .carousel-dots { display: flex; justify-content: center; gap: 7px; margin: -8px 0 0; }
     .dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%; background: #d3bfa8; cursor: pointer; transition: transform .2s, background .2s; }
     .dot.active { background: var(--wine); transform: scale(1.35); }
@@ -2066,7 +2064,6 @@
     }
     .event-title { margin-bottom: 9px; font-size: 2rem; line-height: 1; }
     .event-meta { font-size: .73rem; line-height: 1.55; }
-    .dress-row { margin-top: 13px; padding-top: 12px; font-size: .69rem; }
     .event-view {
       align-self: flex-start;
       margin-top: 17px;
@@ -2998,7 +2995,7 @@
       const labels = {
         en: {
           details: "Details to follow", timeTba: "Time to be confirmed", placeTba: "Venue to be confirmed",
-          dress: "Dress code", dayTba: "Date to be announced",
+          dayTba: "Date to be announced",
           countdown: (d,h,m,s) => `${d} days · ${h} hrs · ${m} min · ${s} sec`,
           datePassed: "The supplied wedding date has passed. Please confirm it before sharing this as an upcoming invitation.",
           storyCaptions: ["A moment to cherish", "Together in joy", "A day to remember", "With love", "Our forever"],
@@ -3027,7 +3024,7 @@
         },
         mr: {
           details: "तपशील लवकरच", timeTba: "वेळ निश्चित व्हायची आहे", placeTba: "स्थळ निश्चित व्हायचे आहे",
-          dress: "वेशभूषा", dayTba: "तारीख लवकरच जाहीर होईल",
+          dayTba: "तारीख लवकरच जाहीर होईल",
           countdown: (d,h,m,s) => `${d} दिवस · ${h} तास · ${m} मिनिटे · ${s} सेकंद`,
           datePassed: "दिलेली लग्नाची तारीख उलटून गेली आहे. आगामी आमंत्रण म्हणून शेअर करण्यापूर्वी कृपया तारीख निश्चित करा.",
           storyCaptions: ["जपून ठेवावा असा क्षण", "आनंदात एकत्र", "स्मरणात राहणारा दिवस", "प्रेमासह", "आपले कायमचे नाते"],
@@ -3090,9 +3087,10 @@
       };
 
       const functions = [
-        { id:"haldi", title:["Haldi Ceremony","हळदी समारंभ"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["9:05 AM","सकाळी ९:०५"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], dress:["Wear yellow","पिवळे परिधान करा"], color:"#f2c431", icon:"🌼", scene:"scene-hal" },
-        { id:"pheras", title:["Pheras","फेरे"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["1:05 PM","दुपारी १:०५"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], dress:["Festive · red & gold","उत्सवी · लाल आणि सोनेरी"], color:"linear-gradient(90deg,#9f2238 0 50%,#d1a73e 50%)", icon:"🔥", scene:"scene-baraat" },
-        { id:"mangalashtika", title:["Mangalashtika","मंगलाष्टक"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["2:40 PM","दुपारी २:४०"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], dress:["Festive · red & gold","उत्सवी · लाल आणि सोनेरी"], color:"linear-gradient(90deg,#9f2238 0 50%,#d1a73e 50%)", icon:"🌼", scene:"scene-baraat" }
+        { id:"ghana-mehendi", title:["Ghana and Mehendi","घाणा आणि मेहंदी"], day:["Friday, 25 December 2026","शुक्रवार, २५ डिसेंबर २०२६"], time:"", place:["Loni, Taluka-Madha, Zilla-Solapur","लोणी, तालुका-माढा, जिल्हा-सोलापूर"], icon:"🌿", scene:"scene-meh" },
+        { id:"haldi", title:["Haldi Ceremony","हळदी समारंभ"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["9:05 AM","सकाळी ९:०५"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], icon:"🌼", scene:"scene-hal" },
+        { id:"pheras", title:["Pheras","फेरे"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["1:05 PM","दुपारी १:०५"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], icon:"🔥", scene:"scene-baraat" },
+        { id:"mangalashtika", title:["Mangalashtika","मंगलाष्टक"], day:["Sunday, 27 December 2026","रविवार, २७ डिसेंबर २०२६"], time:["2:40 PM","दुपारी २:४०"], place:["Sanket Mangal Karyalay, Kurduwadi","संकेत मंगल कार्यालय, कुर्डूवाडी"], icon:"🌼", scene:"scene-baraat" }
       ];
 
       const localized = (value) => Array.isArray(value) ? value[language === "en" ? 0 : 1] : value;
@@ -3111,8 +3109,6 @@
 
       function eventDetail(item) {
         const values = [localized(item.day), localized(item.time), localized(item.place)];
-        const dress = localized(item.dress);
-        if (dress) values.push(`${labels[language].dress}: ${dress}`);
         return values.filter(Boolean).join(" · ");
       }
 
@@ -3122,7 +3118,7 @@
         timeline.classList.remove("is-visible");
         timeline.innerHTML = functions.map((item) => `
           <li class="${item.id === "pheras" ? "timeline-main" : ""}">
-            <button class="timeline-item" id="timeline-${item.id}" type="button" data-function="${item.id}" style="--timeline-color:${item.color}">
+            <button class="timeline-item" id="timeline-${item.id}" type="button" data-function="${item.id}">
               <span><span class="timeline-title">${localized(item.title)}</span><span class="timeline-detail">${eventDetail(item)}</span></span>
               <span class="timeline-arrow" aria-hidden="true">↗</span>
             </button>
@@ -3139,14 +3135,10 @@
             .filter(Boolean)
             .map((detail) => `<p class="event-meta">${localized(detail)}</p>`)
             .join("");
-          const dress = item.dress
-            ? `<div class="dress-row"><span class="swatch" style="--swatch:${item.color}"></span><span>${labels[language].dress}: ${localized(item.dress)}</span></div>`
-            : "";
           return `<article class="event-card ${item.scene}" data-index="${index % functions.length}" aria-label="${localized(item.title)}">
             <span class="event-icon" aria-hidden="true">${item.icon}</span>
             <h3 class="event-title">${localized(item.title)}</h3>
             ${details}
-            ${dress}
             <button class="event-view" type="button" data-function="${item.id}">${labels[language].viewDetails} <span aria-hidden="true">↗</span></button>
           </article>`;
         }).join("");
